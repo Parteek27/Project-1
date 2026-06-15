@@ -1,0 +1,20 @@
+{
+  "data" : [
+    {
+      "userEmail" : "rahulshettyacademy",
+      "userPassword" : "Learning@830$3mK2",
+      "productName" : "Blackberry"
+    },
+    {
+      "userEmail" : "rahulshettyacademy",
+      "userPassword" : "Learning@830$3mK2",
+      "productName" : "iphone X"
+    },
+    {
+      "userEmail" : "rahulshettyacad",
+      "userPassword" : "Learning@830$3mK2",
+      "productName" : "OnePlus"
+    }
+  ]
+
+}
